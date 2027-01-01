@@ -4,7 +4,7 @@ import asyncio
 import contextlib
 import tarfile
 import zipfile
-from collections.abc import Iterator
+from collections.abc import Generator
 from pathlib import Path, PurePosixPath
 from typing import cast
 
@@ -385,7 +385,7 @@ class ArchiveConnector(SourceConnector):
 
     @staticmethod
     @contextlib.contextmanager
-    def _open_tar_archive(archive_path: Path) -> Iterator[tarfile.TarFile]:
+    def _open_tar_archive(archive_path: Path) -> Generator[tarfile.TarFile]:
         with tarfile.open(archive_path) as archive:
             yield archive
 

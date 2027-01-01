@@ -62,12 +62,12 @@ dev = [
   # here would block ``uv sync`` per F009 lesson #4. Re-add at
   # 0.1.0a2 alongside the [mcp] extra.
   "lxml>=5.0.0",
-  "pillow>=12.2.0",
-  "pytest>=8.3.5",
-  "pytest-asyncio>=0.26.0",
+  "pillow>=13.0.0",
+  "pytest>=9.0.3",
+  "pytest-asyncio>=1.3.0",
   "pytest-cov>=6.0.0",
   "ruff>=0.11.0",
-  "ty>=0.0.1a17",
+  "ty>=1.5.0",
 ]
 
 [project.scripts]
@@ -139,6 +139,8 @@ markers = [
   "unit: focused unit checks",
   "live: tests that hit the real public internet (deselected by default)",
   "requires_browser: tests that require the [browser] extra + Playwright runtime",
+  "network: tests that need network access (excluded in CI)",
+  "slow: long-running tests (excluded in CI)",
 ]
 
 [tool.coverage.run]

@@ -33,7 +33,7 @@ def main(argv: list[str] | None = None) -> None:
         # the [mcp] extra (which is itself pending kaos-mcp ship; see
         # CHANGELOG 0.1.0a1). The static analyser cannot resolve the
         # import in environments where the extra is not installed.
-        from kaos_mcp import KaosMCPServer, KaosMCPSettings  # ty: ignore[unresolved-import]
+        from kaos_mcp import KaosMCPServer, KaosMCPSettings  # ty: ignore[import-not-found]
     except ImportError:
         print(
             "Error: MCP server requires the 'mcp' extra.\n"
