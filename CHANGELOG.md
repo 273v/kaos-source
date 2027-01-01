@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Update locked dependencies to clear known vulnerabilities in `certifi`,
+  `pillow` and `pyjwt`. The development minimum for `pillow` is now 13.0.0.
+  One Pillow advisory (CVE-2026-137940, `ImageMath` division) has no fixed
+  release yet; `kaos-source` does not use `ImageMath`.
+
 ## [0.1.5] — 2026-09-23
 
 ### Fixed

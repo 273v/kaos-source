@@ -48,7 +48,7 @@ from kaos_core.path_resolver import (
 )
 
 if TYPE_CHECKING:
-    from collections.abc import AsyncIterator
+    from collections.abc import AsyncGenerator
 
 
 @asynccontextmanager
@@ -57,7 +57,7 @@ async def resolve_source_input(
     context: KaosContext | None,
     *,
     allowed_mime_types: tuple[str, ...] | None = None,
-) -> AsyncIterator[ResolvedInput]:
+) -> AsyncGenerator[ResolvedInput]:
     """Resolve an agent-supplied path/URI to a real on-disk path.
 
     Adapter wrapping :func:`kaos_core.path_resolver.resolve_input_path`
